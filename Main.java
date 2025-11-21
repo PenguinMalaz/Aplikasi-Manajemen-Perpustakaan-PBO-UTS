@@ -90,7 +90,7 @@ public class Main {
 
         } else if (pilihTambah == 2) {
             // Penambahan buku fiksi
-            _inputBuku("non-fiksi");
+            _inputBuku("fiksi");
 
         } else if (pilihTambah == 3) {
             // Penambahan buku non-fiksi
@@ -108,22 +108,23 @@ public class Main {
         String pengarang = scanner.nextLine();
 
         if (jenisBuku == "fiksi") {
-
-            // Penginputan
-            System.out.print("Masukkan Bidang: ");
-            String bidang = scanner.nextLine();
-
-            // Masukan ke dalam list daftar buku
-            daftarBuku.add(new BukuNonFiksi(id, judul, pengarang, bidang));
-            System.out.println("Buku Non-Fiksi berhasil ditambahkan!");
-        } else if(jenisBuku == "non-fiksi"){
             // Penginputan
             System.out.print("Masukkan Genre: ");
             String genre = scanner.nextLine();
 
-            // Masukan ke dalam list genre
+            // Masukan ke dalam list daftar buku
             daftarBuku.add(new BukuFiksi(id, judul, pengarang, genre));
             System.out.println("Buku Fiksi berhasil ditambahkan!");
+            
+        } else if(jenisBuku == "non-fiksi"){
+            // Penginputan
+            System.out.print("Masukkan Bidang: ");
+            String bidang = scanner.nextLine();
+            
+
+            // Masukan ke dalam list daftar buku
+            daftarBuku.add(new BukuNonFiksi(id, judul, pengarang, bidang));
+            System.out.println("Buku Non-Fiksi berhasil ditambahkan!");
         }
     }
 
