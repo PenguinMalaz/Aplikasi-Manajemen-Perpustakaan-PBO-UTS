@@ -1,4 +1,3 @@
-// File: Buku.java
 public class Buku {
     private String kodeBuku;
     private String judul;
